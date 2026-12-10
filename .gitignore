@@ -1,0 +1,7 @@
+# 3vnr-2c3c02
+vendor/
+node_modules/
+*.tsbuildinfo
+*.log
+*.user
+# 49vq-dd4f
